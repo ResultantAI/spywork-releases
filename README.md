@@ -1,5 +1,7 @@
 # SPYWORK
 
+**Download page: https://spywork-game.netlify.app**
+
 **For parents:** SPYWORK is a spy thriller shooter for the Mac, rated about PG-13 (gunfire and combat violence, with blood decals). It has no text chat and no voice chat. Friends play together only by sharing a code. It was made by Chris.
 
 - **Platform:** Mac only, macOS 11 or later, Apple Silicon or Intel (one universal app).
@@ -8,7 +10,7 @@
 
 ## Download
 
-**[Download SPYWORK for Mac](https://github.com/ResultantAI/spywork-releases/releases/latest/download/SPYWORK-mac.zip)** (SPYWORK-mac.zip, about 1.1 GB, always the latest release)
+**[Download SPYWORK for Mac](https://github.com/ResultantAI/spywork-releases/releases/latest/download/SPYWORK-mac.zip)** (SPYWORK-mac.zip, 1.13 GB, always the latest release)
 
 ## Grown-up needed once
 
@@ -21,7 +23,7 @@ The app is not notarized by Apple, so the first time takes a grown-up and the Ma
 
 From then on SPYWORK opens like any other app.
 
-**The very first launch is slow.** The game prepares its graphics for this Mac: the main menu takes about half a minute, and the first map you load can sit still for several minutes. Leave it running; it only happens once.
+**The first map takes about 4 minutes to load, once.** The game prepares its graphics for this Mac: the main menu takes about half a minute, and the first time each map loads a loading screen explains the wait (about 4 minutes for the first map, mostly while the Mac prepares the lighting; the Mac may show a spinning wheel). Leave it running. After that, maps load in seconds.
 
 ## How to play with a friend
 
@@ -30,13 +32,15 @@ Both of you need the same version of SPYWORK. If the versions differ, the game s
 **Host**
 1. Choose **ONLINE**, then **HOST**.
 2. Pick a mode (and a map if you like), then **OPEN LOBBY**.
-3. Tell your friend the code on the screen, or press **COPY CODE** and text it. When they're in, press **START**.
+3. Tell your friend the 6-character code on the screen (like 7KX9QB). When they're in, press **START**.
 
 **Join**
 1. Choose **ONLINE**, then **JOIN**.
-2. Type the code (or **PASTE** it, Cmd+V). A typo is caught before the game tries to connect.
+2. Type the 6 characters (or **PASTE** them, Cmd+V). A wrong or expired code gets a plain message.
 
-The code goes through a free public relay, so it never contains your home's internet address. If the host leaves, the match ends; if a friend drops out, a bot takes their place.
+If the game can't reach the code service, the host's screen shows a longer 28-character code instead: press **COPY CODE**, text it, and your friend presses **PASTE**.
+
+The game goes through a free public relay, so the code never contains your home's internet address. Short codes stop working when the host closes the lobby, or after 3 hours. If the host leaves, the match ends; if a friend drops out, a bot takes their place.
 
 Online names are the callsign from **OPERATIVE**: letters and digits, up to 12. A rude name is swapped for AGENT and two digits.
 
@@ -49,6 +53,7 @@ An Xbox controller, or keyboard and mouse. **SETTINGS** lists every binding and 
 ## Privacy
 
 - **No accounts, no tracking, no chat.** The game does no analytics.
+- **Short codes:** the code service at spywork-game.netlify.app keeps only the game's relay link, the version and when the code expires, for up to 3 hours. No names, no addresses.
 - **Relay:** online games go through the noray relay at `foxssake.studio`, run by the author of the open-source netfox project.
 - **Hosting** also asks your router to open a port (UPnP) and asks a public STUN server (Google's or Cloudflare's) for your public address; those are used only for the ADVANCED codes.
 
